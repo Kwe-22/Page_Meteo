@@ -1,37 +1,8 @@
 {
   "source": "maree.shom.fr",
   "port": "Dahouet",
-  "updated": "2026-11-30T14:56:07.192Z",
+  "updated": "2026-12-01T22:17:00.922Z",
   "days": [
-    {
-      "date": "2026-11-30",
-      "extrema": [
-        {
-          "type": "BM",
-          "time": "05:14",
-          "height": 2.85,
-          "coef": null
-        },
-        {
-          "type": "PM",
-          "time": "10:56",
-          "height": 10.11,
-          "coef": 66
-        },
-        {
-          "type": "BM",
-          "time": "17:47",
-          "height": 2.84,
-          "coef": null
-        },
-        {
-          "type": "PM",
-          "time": "23:35",
-          "height": 9.47,
-          "coef": 62
-        }
-      ]
-    },
     {
       "date": "2026-12-01",
       "extrema": [
@@ -197,6 +168,29 @@
           "time": "23:48",
           "height": 2.93,
           "coef": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "extrema": [
+        {
+          "type": "PM",
+          "time": "05:36",
+          "height": 10.11,
+          "coef": 69
+        },
+        {
+          "type": "BM",
+          "time": "12:10",
+          "height": 2.75,
+          "coef": null
+        },
+        {
+          "type": "PM",
+          "time": "17:57",
+          "height": 10.05,
+          "coef": 70
         }
       ]
     }

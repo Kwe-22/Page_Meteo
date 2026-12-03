@@ -1,60 +1,8 @@
 {
   "source": "maree.shom.fr",
   "port": "Dahouet",
-  "updated": "2026-12-01T22:17:00.922Z",
+  "updated": "2026-12-03T03:29:30.972Z",
   "days": [
-    {
-      "date": "2026-12-01",
-      "extrema": [
-        {
-          "type": "BM",
-          "time": "06:11",
-          "height": 3.36,
-          "coef": null
-        },
-        {
-          "type": "PM",
-          "time": "11:56",
-          "height": 9.57,
-          "coef": 58
-        },
-        {
-          "type": "BM",
-          "time": "18:48",
-          "height": 3.31,
-          "coef": null
-        }
-      ]
-    },
-    {
-      "date": "2026-12-02",
-      "extrema": [
-        {
-          "type": "PM",
-          "time": "00:40",
-          "height": 9.06,
-          "coef": 55
-        },
-        {
-          "type": "BM",
-          "time": "07:15",
-          "height": 3.7,
-          "coef": null
-        },
-        {
-          "type": "PM",
-          "time": "13:05",
-          "height": 9.23,
-          "coef": 53
-        },
-        {
-          "type": "BM",
-          "time": "19:54",
-          "height": 3.57,
-          "coef": null
-        }
-      ]
-    },
     {
       "date": "2026-12-03",
       "extrema": [
@@ -191,6 +139,64 @@
           "time": "17:57",
           "height": 10.05,
           "coef": 70
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "extrema": [
+        {
+          "type": "BM",
+          "time": "00:30",
+          "height": 2.74,
+          "coef": null
+        },
+        {
+          "type": "PM",
+          "time": "06:16",
+          "height": 10.36,
+          "coef": 72
+        },
+        {
+          "type": "BM",
+          "time": "12:50",
+          "height": 2.55,
+          "coef": null
+        },
+        {
+          "type": "PM",
+          "time": "18:37",
+          "height": 10.2,
+          "coef": 73
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "extrema": [
+        {
+          "type": "BM",
+          "time": "01:08",
+          "height": 2.61,
+          "coef": null
+        },
+        {
+          "type": "PM",
+          "time": "06:53",
+          "height": 10.5,
+          "coef": 74
+        },
+        {
+          "type": "BM",
+          "time": "13:28",
+          "height": 2.41,
+          "coef": null
+        },
+        {
+          "type": "PM",
+          "time": "19:14",
+          "height": 10.27,
+          "coef": 74
         }
       ]
     }

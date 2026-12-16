@@ -1,66 +1,8 @@
 {
   "source": "maree.shom.fr",
   "port": "Dahouet",
-  "updated": "2026-12-14T20:27:58.018Z",
+  "updated": "2026-12-16T00:02:50.372Z",
   "days": [
-    {
-      "date": "2026-12-14",
-      "extrema": [
-        {
-          "type": "BM",
-          "time": "03:56",
-          "height": 3.17,
-          "coef": null
-        },
-        {
-          "type": "PM",
-          "time": "09:40",
-          "height": 9.91,
-          "coef": 60
-        },
-        {
-          "type": "BM",
-          "time": "16:19",
-          "height": 3.07,
-          "coef": null
-        },
-        {
-          "type": "PM",
-          "time": "22:03",
-          "height": 9.49,
-          "coef": 57
-        }
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "extrema": [
-        {
-          "type": "BM",
-          "time": "04:30",
-          "height": 3.47,
-          "coef": null
-        },
-        {
-          "type": "PM",
-          "time": "10:18",
-          "height": 9.58,
-          "coef": 55
-        },
-        {
-          "type": "BM",
-          "time": "16:56",
-          "height": 3.37,
-          "coef": null
-        },
-        {
-          "type": "PM",
-          "time": "22:43",
-          "height": 9.17,
-          "coef": 52
-        }
-      ]
-    },
     {
       "date": "2026-12-16",
       "extrema": [
@@ -197,6 +139,58 @@
           "time": "21:59",
           "height": 3.38,
           "coef": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "extrema": [
+        {
+          "type": "PM",
+          "time": "03:53",
+          "height": 9.54,
+          "coef": 61
+        },
+        {
+          "type": "BM",
+          "time": "10:32",
+          "height": 3.22,
+          "coef": null
+        },
+        {
+          "type": "PM",
+          "time": "16:23",
+          "height": 9.76,
+          "coef": 66
+        },
+        {
+          "type": "BM",
+          "time": "23:04",
+          "height": 2.85,
+          "coef": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "extrema": [
+        {
+          "type": "PM",
+          "time": "04:53",
+          "height": 10.14,
+          "coef": 72
+        },
+        {
+          "type": "BM",
+          "time": "11:34",
+          "height": 2.59,
+          "coef": null
+        },
+        {
+          "type": "PM",
+          "time": "17:24",
+          "height": 10.28,
+          "coef": 77
         }
       ]
     }

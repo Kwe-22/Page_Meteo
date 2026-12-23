@@ -44,7 +44,7 @@ jobs:
           # depuis un ancien commit), puis y remettre le fichier qui vient d'être produit.
           cp marees.json "$RUNNER_TEMP/marees.json"
           git fetch origin "$GITHUB_REF_NAME"
-          git checkout -B "$GITHUB_REF_NAME" "origin/$GITHUB_REF_NAME"
+          git checkout -f -B "$GITHUB_REF_NAME" "origin/$GITHUB_REF_NAME"
           cp "$RUNNER_TEMP/marees.json" marees.json
           git add marees.json
           if git diff --cached --quiet; then
